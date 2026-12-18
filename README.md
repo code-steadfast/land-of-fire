@@ -24,7 +24,8 @@ My home lab, named after the world of Naruto. If you know the series, the names 
 | 3 | [Install Proxmox VE on konoha](docs/03-install-proxmox.md) |
 | 4 | [Move the server to the router (headless)](docs/04-move-to-router.md) |
 | 5 | [First login, free updates and a tour](docs/05-first-login-and-updates.md) |
-| next | Home Assistant VM |
+| 6 | [Home Assistant VM "shikamaru", built by hand](docs/06-home-assistant-vm.md) |
+| next | Thread / Matter: first sensor |
 
 Also see: [Troubleshooting](docs/troubleshooting.md) · [Glossary](docs/glossary.md)
 
@@ -34,6 +35,7 @@ Also see: [Troubleshooting](docs/troubleshooting.md) · [Glossary](docs/glossary
 |---|---|
 | Hardware | Mini PC (came with Windows 11), 500 GB NVMe, 2 network ports |
 | Hypervisor | Proxmox VE 9.x on `konoha.home`, `https://<server-ip>:8006`, wired to the router |
+| Home Assistant | Home Assistant OS VM `shikamaru` (VM 100, 2 cores, 4 GB RAM), `http://<ha-ip>:8123` |
 
 ## Rules for this repo
 

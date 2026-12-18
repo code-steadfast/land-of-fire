@@ -15,3 +15,8 @@
 | Task log times look wrong (end time before start, entries "in the future") | The PC's hardware clock was set to local time by Windows; Proxmox reads it as UTC, so it ran ~1 hour ahead until it synced with an internet time server (after reboot) | Nothing to do. Check **konoha → System → Time** shows the right time. Old log entries keep the wrong timestamps |
 | Red "Update package database: Error command 'apt-get update' failed" in the task log | Leftover from before switching to the No-Subscription repo | Ignore once later refreshes say OK |
 | Updates list still shows packages after upgrading | List not refreshed | Click **Refresh**; if packages remain, click **Upgrade** again |
+| HA OS download: `404 Not Found` | "Latest" release (18.5) had no PC image (Pi/Yellow-only security release) | Use the newest release that contains `haos_ova-<ver>.qcow2.xz` (we used 18.4) |
+| "No such file or directory" after pasting several commands | Long line broke while pasting | Paste one command at a time |
+| Imported disk not visible under Hardware | Page not refreshed | Reload the browser page |
+| CPU type shows `x86-64-v2-AES` on Confirm | Type "host" didn't stick | Go back to CPU tab, select **host** |
+| HA location detection shows the wrong city | Guessed from the internet connection | Type the city and drag the pin |
