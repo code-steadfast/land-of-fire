@@ -1,0 +1,8 @@
+# Secrets never go to GitHub
+secrets.env
+*.secret
+*.key
+.env
+
+# macOS
+.DS_Store
