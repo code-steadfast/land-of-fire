@@ -1,0 +1,17 @@
+# Troubleshooting and lessons learned
+
+| Problem | Cause | Fix |
+|---|---|---|
+| Rufus: "DD image writing mode will be enforced" | Proxmox ISO is ISOHybrid | Normal, click OK |
+| Windows asks to format the USB stick after Rufus | Linux partitions | Click Cancel |
+| Wrong letters in password at console | German keyboard swaps Y/Z | Avoid Y, Z and odd symbols in the root password |
+| "IP address is not valid" in installer | Typo | Type `192.168.1.200/24` exactly, no spaces |
+| Typed password at `konoha login:` and saw it | That prompt asks for the **username** | Type `root` first; the password prompt is hidden |
+| Can't reach the Proxmox page | Mac on mobile data / router still booting | Join the home Wi-Fi; wait for the router |
+| No Wi-Fi option for Proxmox | Proxmox is designed for wired networking | Use a cable, powerline, or move the PC |
+| "No valid subscription" popups | Free version | Click OK, harmless |
+| `apt-get update` failed | Enterprise repo enabled | Switch to No-Subscription repo ([guide 5](05-first-login-and-updates.md)) |
+| Passwords app shows the entry on iPhone but not on Mac | iCloud sync delay | Wait, or edit it on the iPhone |
+| Task log times look wrong (end time before start, entries "in the future") | The PC's hardware clock was set to local time by Windows; Proxmox reads it as UTC, so it ran ~1 hour ahead until it synced with an internet time server (after reboot) | Nothing to do. Check **konoha → System → Time** shows the right time. Old log entries keep the wrong timestamps |
+| Red "Update package database: Error command 'apt-get update' failed" in the task log | Leftover from before switching to the No-Subscription repo | Ignore once later refreshes say OK |
+| Updates list still shows packages after upgrading | List not refreshed | Click **Refresh**; if packages remain, click **Upgrade** again |

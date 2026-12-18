@@ -21,14 +21,19 @@ My home lab, named after the world of Naruto. If you know the series, the names 
 | 0 | [What is Proxmox and why use it](docs/00-what-is-proxmox.md) |
 | 1 | [Before you start: hardware, Windows licence, what you need](docs/01-before-you-start.md) |
 | 2 | [Create the bootable Proxmox USB stick](docs/02-create-usb-stick.md) |
-| next | Install Proxmox VE |
+| 3 | [Install Proxmox VE on konoha](docs/03-install-proxmox.md) |
+| 4 | [Move the server to the router (headless)](docs/04-move-to-router.md) |
+| 5 | [First login, free updates and a tour](docs/05-first-login-and-updates.md) |
+| next | Home Assistant VM |
+
+Also see: [Troubleshooting](docs/troubleshooting.md) · [Glossary](docs/glossary.md)
 
 ## My setup
 
 | Thing | Value |
 |---|---|
 | Hardware | Mini PC (came with Windows 11), 500 GB NVMe, 2 network ports |
-| Plan | Proxmox VE, then Home Assistant in a VM |
+| Hypervisor | Proxmox VE 9.x on `konoha.home`, `https://<server-ip>:8006`, wired to the router |
 
 ## Rules for this repo
 
