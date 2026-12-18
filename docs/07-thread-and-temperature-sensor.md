@@ -22,13 +22,15 @@ Google Home / Alexa don't replace Home Assistant here. Google Home is only the *
 
 ## Step 1: Turn on Thread on the Google TV Streamer
 
-1. Switch the TV to the Streamer's HDMI input.
+1. Turn on the TV and switch to the Streamer's HDMI input.
 2. Make sure the Streamer is online on the home Wi-Fi (it was offline after the Wi-Fi had been changed).
-3. Open the Streamer's settings: press the quick-settings button, then the **gear icon at the top right of the blue panel** (not the quick panel itself).
-4. Find **Thread network**. It was **disabled** → **enable** it.
-5. Also enable **Share Thread network credentials**.
+3. Open the quick settings panel, then the **gear icon** at the top right of the blue panel → **All settings**.
+4. Scroll down to **Network & Internet**.
+5. Under the Wi-Fi list, open **See all** → **Other options**. There you'll find *Quick connect*, *Add new network*, *Scanning always available* and **Thread network**.
+6. **Thread network** was **disabled** → **enable** it.
+7. Also enable **Share Thread network credentials**.
 
-<!-- TODO: add the exact menu path on the Streamer where "Thread network" is found -->
+Path in short: **Settings (gear) → All settings → Network & Internet → See all → Other options → Thread network**
 
 ## Step 2: Matter and Thread in Home Assistant
 
