@@ -13,6 +13,7 @@ Written honestly so the same mistakes are not repeated. "I" is Claude, the AI as
 7. Home Assistant's Thread page showed **no network at all**. I noticed this ("Shikamaru can't see any Thread network") and even guessed the Streamer's Thread might be off — but still pushed towards buying the stick.
 8. Akshit wanted to check the Streamer's own settings. I said **"I'd skip it, there's no switch that would fix it"**.
 9. Akshit checked anyway (switching the TV to the Streamer's input). **Thread network was disabled.** After enabling it (and "share credentials"), the sensor was added in Google Home and then shared to Home Assistant. **No purchase needed.**
+10. For the window sensor I suggested a *different* pairing path ("already in use → Google Home") instead of the one that had just worked. It didn't show the share option. Akshit went back to the proven path, which worked.
 
 The session was paused several times along the way, thinking a purchase was required.
 
@@ -26,7 +27,8 @@ The session was paused several times along the way, thinking a purchase was requ
 | 4 | Pre-judged the colleague's advice ("same wall") | Less openness to the correct direction |
 | 5 | Read the clue "no Thread network visible at all" but didn't follow it | That pointed to the border router being off, not to the iPhone |
 | 6 | Made claims about Echo/Amazon Thread without verifying | Possibly dismissed another free option |
-| 7 | Smaller: assumed "latest" HA OS release had a PC image (404); gave several steps / multi-line commands at once; went too fast | Extra confusion and retries |
+| 7 | Suggested a new pairing path for the 2nd device instead of repeating the one that worked | Wasted time on the window sensor |
+| 8 | Smaller: assumed "latest" HA OS release had a PC image (404); gave several steps / multi-line commands at once; went too fast | Extra confusion and retries |
 
 ## Root causes
 

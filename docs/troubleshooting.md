@@ -25,3 +25,6 @@
 | Google TV Streamer offline in Google Home | Still on the old Wi-Fi | Reconnect it to the current Wi-Fi |
 | Sensor screen blank | No batteries / plastic strip | Insert AAA batteries |
 | Can't tap the sensor in Google Home | Climate view is a summary | Use the grid (all devices) view |
+| No share option via "already in use → Google Home" (iPhone) | Path didn't work for us | Use the pairing code + **More options** path ([guide 8](08-window-sensor.md)) |
+| "Error updating entity: not found" while naming | Renamed before setup finished | Close; device is there |
+| Window sensor says open while window is shut | Magnet too far / grooves not aligned | Slide magnet along the sensor until it shows Closed; tape-test before sticking |
