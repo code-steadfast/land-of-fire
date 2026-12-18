@@ -14,6 +14,15 @@ My home lab, named after the world of Naruto. If you know the series, the names 
 | **hokage** | The leader who watches over the village | Planned: monitoring of everything in konoha |
 | **kakashi** | The teacher | Planned: an Ubuntu VM for learning Linux |
 
+## Guides
+
+| # | Guide |
+|---|---|
+| 0 | [What is Proxmox and why use it](docs/00-what-is-proxmox.md) |
+| 1 | [Before you start: hardware, Windows licence, what you need](docs/01-before-you-start.md) |
+| 2 | [Create the bootable Proxmox USB stick](docs/02-create-usb-stick.md) |
+| next | Install Proxmox VE |
+
 ## My setup
 
 | Thing | Value |
