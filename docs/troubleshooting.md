@@ -20,3 +20,8 @@
 | Imported disk not visible under Hardware | Page not refreshed | Reload the browser page |
 | CPU type shows `x86-64-v2-AES` on Confirm | Type "host" didn't stick | Go back to CPU tab, select **host** |
 | HA location detection shows the wrong city | Guessed from the internet connection | Type the city and drag the pin |
+| "Thread border router required" when adding a Matter device | Thread was **disabled** on the Google TV Streamer | Enable **Thread network** (+ share credentials) in the Streamer settings ([guide 7](07-thread-and-temperature-sensor.md)) |
+| HA Thread settings: no network listed at all | No border router active | Same as above: the border router is off |
+| Google TV Streamer offline in Google Home | Still on the old Wi-Fi | Reconnect it to the current Wi-Fi |
+| Sensor screen blank | No batteries / plastic strip | Insert AAA batteries |
+| Can't tap the sensor in Google Home | Climate view is a summary | Use the grid (all devices) view |

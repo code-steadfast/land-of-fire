@@ -1,0 +1,52 @@
+# Retrospective: getting Thread to work
+
+Written honestly so the same mistakes are not repeated. "I" is Claude, the AI assistant that guided the setup.
+
+## What happened
+
+1. I explained that Thread devices need a border router and named the Google TV Streamer and a USB stick as options.
+2. Adding the sensor in Google Home on the iPhone failed with **"Thread border router required"**.
+3. I concluded the cause was that **Google doesn't share Thread credentials with iPhones**, stated it as fact, and recommended buying a **USB Thread stick (~40–50 €)**.
+4. Akshit remembered the **Alexa Echo** speakers. I said Amazon also keeps its Thread network to itself and repeated the stick recommendation. (Not verified.)
+5. Akshit's colleague said it should work: add the device via the Home Assistant app → Matter, and configure the Streamer as the border router. I said it would probably hit "the same wall".
+6. We tried it. Same error. I again recommended the stick.
+7. Home Assistant's Thread page showed **no network at all**. I noticed this ("Shikamaru can't see any Thread network") and even guessed the Streamer's Thread might be off — but still pushed towards buying the stick.
+8. Akshit wanted to check the Streamer's own settings. I said **"I'd skip it, there's no switch that would fix it"**.
+9. Akshit checked anyway (switching the TV to the Streamer's input). **Thread network was disabled.** After enabling it (and "share credentials"), the sensor was added in Google Home and then shared to Home Assistant. **No purchase needed.**
+
+The session was paused several times along the way, thinking a purchase was required.
+
+## What went wrong (my side)
+
+| # | Mistake | Effect |
+|---|---|---|
+| 1 | Treated a plausible explanation (iPhone can't get Google's Thread credentials) as confirmed | Wrong diagnosis drove everything after |
+| 2 | Recommended buying hardware before checking the settings of hardware already owned | Nearly an unnecessary 40–50 € purchase; frustration, pauses |
+| 3 | Pushed back on the user's instinct to check the Streamer settings | That check was the actual fix |
+| 4 | Pre-judged the colleague's advice ("same wall") | Less openness to the correct direction |
+| 5 | Read the clue "no Thread network visible at all" but didn't follow it | That pointed to the border router being off, not to the iPhone |
+| 6 | Made claims about Echo/Amazon Thread without verifying | Possibly dismissed another free option |
+| 7 | Smaller: assumed "latest" HA OS release had a PC image (404); gave several steps / multi-line commands at once; went too fast | Extra confusion and retries |
+
+## Root causes
+
+- **Confidence over verification.** I filled a gap with a general rule ("Google + iPhone = no Thread") instead of checking the specific device.
+- **Jumping to a known-good generic fix** (buy the stick) instead of eliminating causes one by one, starting with free ones.
+- **Not listening enough** to the person in front of the hardware and to the colleague with a working setup.
+
+## Rules for next time
+
+1. **Before suggesting any purchase, check everything already owned**: every candidate device, its settings and toggles, firmware/updates. A purchase is the last resort and must come with the evidence for why nothing owned can do it.
+2. **Say what is verified and what is a guess.** "I think…" is fine; presenting a guess as fact is not.
+3. **Follow diagnostic clues literally.** "No network visible" means look at the thing that should create the network.
+4. **When the user or a colleague says "it should work", investigate before arguing.**
+5. **Once a procedure works, reuse it exactly** for the next device and write it down.
+6. **One step at a time, one command at a time**, and wait for confirmation.
+7. **Check release assets/compatibility** instead of assuming "latest" fits.
+
+## What went well
+
+- Building the Home Assistant VM by hand: every setting is understood and documented.
+- Akshit's persistence in checking the TV settings.
+- Testing the window sensor with tape before sticking it down.
+- Writing everything down as we went.
