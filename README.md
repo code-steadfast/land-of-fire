@@ -27,7 +27,8 @@ My home lab, named after the world of Naruto. If you know the series, the names 
 | 6 | [Home Assistant VM "shikamaru", built by hand](docs/06-home-assistant-vm.md) |
 | 7 | [Thread network + temperature/humidity sensor](docs/07-thread-and-temperature-sensor.md) |
 | 8 | [Window sensor on a Velux roof window](docs/08-window-sensor.md) |
-| next | Smart plug and first automations |
+| 9 | [Smart bulbs and the desk plug](docs/09-lights-and-plugs.md) |
+| next | Sensors (temperature, windows, motion) and first automations |
 
 Also see: [Troubleshooting](docs/troubleshooting.md) · [Glossary](docs/glossary.md) · [Retrospective: getting Thread to work](docs/retrospective.md)
 
@@ -39,7 +40,7 @@ Also see: [Troubleshooting](docs/troubleshooting.md) · [Glossary](docs/glossary
 | Hypervisor | Proxmox VE 9.x on `konoha.home`, `https://<server-ip>:8006`, wired to the router |
 | Home Assistant | Home Assistant OS VM `shikamaru` (VM 100, 2 cores, 4 GB RAM), `http://<ha-ip>:8123` |
 | Thread border router | Google TV Streamer (Thread enabled in its settings) |
-| Devices | IKEA TIMMERFLOTTE (temp/humidity), MYGGBETT (window) via Matter |
+| Devices | IKEA via Matter over Thread: TIMMERFLOTTE (temp/humidity), MYGGBETT (window), KAJPLATS bulbs (E27, E14, GU10), GRILLPLATS plug. Full list in [guide 9](docs/09-lights-and-plugs.md) |
 
 ## Rules for this repo
 
