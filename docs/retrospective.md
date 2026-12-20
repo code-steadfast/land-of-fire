@@ -52,3 +52,36 @@ The session was paused several times along the way, thinking a purchase was requ
 - Akshit's persistence in checking the TV settings.
 - Testing the window sensor with tape before sticking it down.
 - Writing everything down as we went.
+
+---
+
+# Retrospective 2: shopping day and the lights
+
+Again written honestly, so the next session goes smoother. "I" is Claude.
+
+## What went wrong (my side)
+
+| # | Mistake | Effect |
+|---|---|---|
+| 1 | Listed the hood bulbs as **normal** E14 bulbs, although Akshit had said he wanted them **smart** | Had to be corrected in the store |
+| 2 | Picked a small 470 lm bulb for the desk lamp to save money, without asking how the lamp is used. It was already too dim | Corrected by Akshit; the 1055 lm bulb fits the need |
+| 3 | Gave long answers with many options and details at once, also by voice | "Too many details", "too fast"; harder to follow while standing in a shop or holding a bulb |
+| 4 | Told Akshit to reset a bulb by switching the hood on/off 6×, without saying this also resets the **other bulb on the same switch** | Hood light 1 had to be recovered |
+| 5 | On the broken balcony socket: first "don't use it", then "okay if firm", then "not okay", then "okay" once I heard it had been like this for 3 years | Confusing and stressful at night ("you are making things a mess") |
+| 6 | Didn't make "check that every bulb has its own code" part of the buying checklist | One bulb without a code; maybe a trip back to IKEA |
+
+## Rules for next time
+
+1. **Re-read what the person said they want** (smart or not, which room, what it's for) before recommending a product.
+2. **Ask how a thing is used before optimising for price.**
+3. **Short answers by voice and in the shop**: one recommendation, one reason, one next step. Details only when asked.
+4. **Before any reset or power-cycle, say what else shares that switch.**
+5. **For safety issues: first make it safe (fuse off), then ask the history** ("has it always been like this?") before giving a verdict, and then give one clear verdict, not several.
+6. **Buying checklist for smart devices**: name/logo, base, power, colour vs white, **code printed on the device itself**, keep the receipt ([guide 9](09-lights-and-plugs.md)).
+
+## What went well
+
+- Checking every box in the store against the list (Matter logo, Pon, base, IP44, Netzbetrieb) avoided several wrong buys (SOLHETTA, LUNNOM, battery light chains).
+- Pairing the outdoor plug **indoors first** and testing the light chain's behaviour after a power cut, before mounting it outside.
+- Akshit's practical calls: measuring the router before choosing a side table, and saying "stop" when it got messy.
+- Seven bulbs and two plugs paired in one morning, all with clear names.

@@ -28,3 +28,17 @@
 | No share option via "already in use → Google Home" (iPhone) | Path didn't work for us | Use the pairing code + **More options** path ([guide 8](08-window-sensor.md)) |
 | "Error updating entity: not found" while naming | Renamed before setup finished | Close; device is there |
 | Window sensor says open while window is shut | Magnet too far / grooves not aligned | Slide magnet along the sensor until it shows Closed; tape-test before sticking |
+| Bulb's box card QR code won't scan / isn't accepted | The yellow card in the box is a link to the IKEA app, not the Matter code | Scan the **Matter QR code printed on the bulb's base** ([guide 9](09-lights-and-plugs.md)) |
+| A bulb has no Matter code on it and won't pair ("Unable to add accessory") | Probably a packing mix-up or faulty bulb | Check every bulb for its code **in the store**; otherwise swap it with the receipt |
+| "Thread border router required" again, although Thread is enabled | The Google TV Streamer was dozing / not reachable | Switch the TV on so the Streamer wakes; if it persists, unplug the Streamer for 10 s, wait 2 min, retry |
+| "Getting your device ready…" never finishes | Google Home screen hangs, but setup completed | After ~2 min close it and check the device list |
+| Tapping a light tile in Google Home only switches it; no gear icon | Light tiles toggle on tap | **Press and hold** the tile to open its page with the gear |
+| Only "Help & feedback" in the menu | You opened the **room group** ("Kitchen lights"), not the single device | Go back and hold the single device tile |
+| All kitchen lights change together | The room control at the top switches the whole room | Use the single device tiles below it |
+| Resetting one bulb (switching power on/off 6×) also affected another bulb | Both bulbs are on the same wall/hood switch | Unscrew the other bulbs on that switch before resetting |
+| A bulb shows "Something went wrong" or the wrong on/off state after bulbs were swapped | It lost connection; the app shows an old state | Switch its power off for a few seconds and on again, wait a minute |
+| Hood bulb reacts slowly | Metal hood blocks the signal; border router is in another room | Expected; improves as more Thread devices are powered |
+| Plug shows two devices in Google Home | One is the on/off switch, one the device/settings entry | Rename the switch to what it controls |
+| Smart plug makes no click | Some plugs switch silently | Check whether the connected device turns on |
+| Streamer setting "Shut off timer when inactive" | Setting it to *Never* keeps the TV screen on | Don't change it; check instead whether lights respond with the TV off |
+| Outdoor socket cover came off when unplugging | Old cover with broken clips | Switch off the fuse, don't touch inside; see [guide 10](10-balcony-lights.md) |
