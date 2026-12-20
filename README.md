@@ -29,6 +29,7 @@ My home lab, named after the world of Naruto. If you know the series, the names 
 | 8 | [Window sensor on a Velux roof window](docs/08-window-sensor.md) |
 | 9 | [Smart bulbs and the desk plug](docs/09-lights-and-plugs.md) |
 | 10 | [Balcony lights on an outdoor smart plug](docs/10-balcony-lights.md) |
+| 11 | [Remote access with Tailscale](docs/11-remote-access-tailscale.md) |
 | next | Sensors (temperature, windows, motion) and first automations |
 
 Also see: [Troubleshooting](docs/troubleshooting.md) · [Glossary](docs/glossary.md) · [Retrospective: getting Thread to work](docs/retrospective.md)
@@ -39,7 +40,7 @@ Also see: [Troubleshooting](docs/troubleshooting.md) · [Glossary](docs/glossary
 |---|---|
 | Hardware | Mini PC (came with Windows 11), 500 GB NVMe, 2 network ports |
 | Hypervisor | Proxmox VE 9.x on `konoha.home`, `https://<server-ip>:8006`, wired to the router |
-| Home Assistant | Home Assistant OS VM `shikamaru` (VM 100, 2 cores, 4 GB RAM), `http://<ha-ip>:8123` |
+| Home Assistant | Home Assistant OS VM `shikamaru` (VM 100, 2 cores, 4 GB RAM), `http://<ha-ip>` (port 80, see [guide 11](docs/11-remote-access-tailscale.md)); remote access via Tailscale |
 | Thread border router | Google TV Streamer (Thread enabled in its settings) |
 | Devices | IKEA via Matter over Thread: TIMMERFLOTTE (temp/humidity), MYGGBETT (window), KAJPLATS bulbs (E27, E14, GU10), GRILLPLATS plug. Full list in [guide 9](docs/09-lights-and-plugs.md) |
 

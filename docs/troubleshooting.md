@@ -42,3 +42,8 @@
 | Smart plug makes no click | Some plugs switch silently | Check whether the connected device turns on |
 | Streamer setting "Shut off timer when inactive" | Setting it to *Never* keeps the TV screen on | Don't change it; check instead whether lights respond with the TV off |
 | Outdoor socket cover came off when unplugging | Old cover with broken clips | Switch off the fuse, don't touch inside; see [guide 10](10-balcony-lights.md) |
+| HA app on mobile data: keeps loading | Its address (`192.168.1.40`) only exists at home | Remote access with Tailscale ([guide 11](11-remote-access-tailscale.md)) |
+| Tailscale ping works, but `http://<100.x>:8123` doesn't load | Home Assistant serves on **port 80** on this install; 8123 is refused | Use the address **without `:8123`** |
+| Tailscale log: `could not connect to local backend server at 127.0.0.1:8123: connection refused` | Nothing listens on 8123 | Same: use port 80 |
+| HA app: "You're disconnected… no URL that we are allowed to use" | "Most secure" mode doesn't allow `http://` addresses away from home | Choose "Less secure" (Tailscale encrypts anyway), or set up HTTPS later |
+| Tailscale admin console: "This machine does not expose any routes" | No subnet routes advertised | Tailscale app → Advertise subnet routes → add `192.168.1.0/24`, then approve in the console |

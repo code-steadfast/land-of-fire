@@ -113,7 +113,7 @@ Afterwards the file in `/tmp` can be deleted: `rm /tmp/haos_ova-*.qcow2`
 
 ## Step 6: Onboarding in the browser
 
-1. Open `http://<ip>:8123` (**http**, not https). First start can show "Preparing Home Assistant" for up to ~20 minutes.
+1. Open `http://<ip>:8123` (**http**, not https). If that is refused, try `http://<ip>` without the port: newer installs serve on port 80 although the banner says 8123 ([guide 11](11-remote-access-tailscale.md)). First start can show "Preparing Home Assistant" for up to ~20 minutes.
 2. **Create my smart home** → your name, a **lowercase username**, a strong password → **save it in your password manager** with the `:8123` address. This is *your* login, so use your own name, not the machine's.
 3. **Home location**: the address search is picky, and "detect location" guessed Amsterdam (it uses the internet connection). Type the city and drag the pin. Used for sunset times and weather; it stays on your server.
 4. **Analytics**: optional. I left everything off.
