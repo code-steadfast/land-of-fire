@@ -28,6 +28,7 @@ My home lab, named after the world of Naruto. If you know the series, the names 
 | 7 | [Thread network + temperature/humidity sensor](docs/07-thread-and-temperature-sensor.md) |
 | 8 | [Window sensor on a Velux roof window](docs/08-window-sensor.md) |
 | 9 | [Smart bulbs and the desk plug](docs/09-lights-and-plugs.md) |
+| 10 | [Balcony lights on an outdoor smart plug](docs/10-balcony-lights.md) |
 | next | Sensors (temperature, windows, motion) and first automations |
 
 Also see: [Troubleshooting](docs/troubleshooting.md) · [Glossary](docs/glossary.md) · [Retrospective: getting Thread to work](docs/retrospective.md)
