@@ -8,15 +8,28 @@ Until now every light was switched by hand in the app. These automations make th
 | Balcony lights off at midnight | Off at 00:00 |
 | Kitchen Light On / Off | Motion after sunset → light on; no motion for 30 s → off |
 | Window close reminder | Notification when a window has been open long enough for the season, or when the room's humidity is back below 50 % |
-| Humidity open window reminder | Notification when a room is above 60 % humidity (07:00–23:00), re-checked every hour |
+| Humidity open window reminder | Notification when a room is above 60 % humidity (07:00–23:00, only when home), re-checked every hour |
 | Rain warning windows open | Notification when it starts raining, or rain is forecast within 2 hours, while a window or the balcony door is open |
-| Heating reminder | Notification when a room is too cold or too warm (October–April, 07:00–23:00) |
+| Heating reminder | Notification when a room is too cold or too warm (October–April, 07:00–23:00, only when home) |
 
 ## Before you start
 
 - **Update first.** Settings showed updates for Home Assistant Core, Matter devices and apps (Matter Server, Tailscale). Turn on **"Create manual backup before update"**, then update. Do the apps first; lights may stop responding for a minute while Matter Server restarts.
 - **Notifications** go to the Home Assistant companion app. Its notify action is called `notify.mobile_app_<your_phone>`. Find yours under **Settings → Tools → Actions**, search `notify.mobile` (in this version "Developer tools" is called **Tools**). Replace `<your_phone>` in the YAML below with it.
 - **Pasting YAML**: Automations → Create automation → Create new automation → **⋮ → Edit in YAML** → delete everything → paste → Save. After saving, the visual editor shows each sensor by name. **"Unknown entity" means an entity ID is wrong**: look it up ([guide 12](12-sensors.md)) and fix it.
+
+## Am I home? (presence without GPS)
+
+Humidity and heating reminders are useless while at work, so those two only run **when I'm home**. Window close and rain warnings run everywhere.
+
+GPS presence from the companion app needs the phone to reach Home Assistant when leaving, which away from home only works with Tailscale permanently on. Instead, Home Assistant checks whether the **iPhone is on the home Wi-Fi**:
+
+1. iPhone: **Settings → Wi-Fi → ⓘ** on the home network → **Private Wi-Fi Address: Fixed** (not Rotating). Note the IP address.
+2. Home Assistant: **Add integration → Ping (ICMP)** → host = the iPhone's IP.
+3. Rename the new entity's ID to `binary_sensor.iphone_at_home` (gear icon).
+4. Condition in the automations: "**not** off for 15 minutes". The 15 minutes cover a sleeping iPhone briefly dropping off the Wi-Fi.
+
+To do: an **IP reservation** for the iPhone in the router, otherwise a new IP one day would make Home Assistant think I'm always away.
 
 ## 1. Balcony lights (built in the visual editor)
 
@@ -112,7 +125,7 @@ A `numeric_state` trigger only fires when the value **crosses** the threshold. A
 
 ```yaml
 alias: Humidity open window reminder
-description: Tells me to air a room when humidity is above 60%
+description: Tells me to air a room when humidity is above 60% (only when I'm home)
 mode: queued
 triggers:
   - trigger: numeric_state
@@ -140,6 +153,13 @@ conditions:
   - condition: time
     after: "07:00:00"
     before: "23:00:00"
+  - condition: not
+    conditions:
+      - condition: state
+        entity_id: binary_sensor.iphone_at_home
+        state: "off"
+        for:
+          minutes: 15
 actions:
   - if:
       - condition: or
@@ -279,7 +299,7 @@ The radiators have normal manual thermostat knobs, so Home Assistant can only **
 
 ```yaml
 alias: Heating reminder
-description: Tells me to turn heating up or down per room
+description: Tells me to turn heating up or down per room (only when I'm home)
 mode: queued
 triggers:
   - trigger: numeric_state
@@ -318,6 +338,13 @@ conditions:
     before: "23:00:00"
   - condition: template
     value_template: "{{ now().month in [10,11,12,1,2,3,4] }}"
+  - condition: not
+    conditions:
+      - condition: state
+        entity_id: binary_sensor.iphone_at_home
+        state: "off"
+        for:
+          minutes: 15
 actions:
   - variables:
       room: "{{ trigger.id.split('_')[0] }}"

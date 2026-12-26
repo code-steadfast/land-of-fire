@@ -56,3 +56,5 @@
 | "Hey Siri" doesn't react while filming | The camera uses the microphone | Film with another device |
 | Can't scan the HomeKit QR code | It's shown on the same phone | Home app → Add Accessory → **More options…** → enter the 8-digit code |
 | TV has no sound after playing music from the phone | Amplifier stays on the AirPlay input | Switch the Eversolo back to **HDMI ARC** |
+| Reminders arrive while away from home | Automation doesn't know whether you're home | Presence via Ping on the iPhone's Wi-Fi IP ([guide 13](13-automations.md)) |
+| Notifications without Tailscale? | Push notifications go through Apple's push service | They work anywhere; only opening the app away from home needs Tailscale |
