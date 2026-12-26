@@ -47,3 +47,12 @@
 | Tailscale log: `could not connect to local backend server at 127.0.0.1:8123: connection refused` | Nothing listens on 8123 | Same: use port 80 |
 | HA app: "You're disconnected… no URL that we are allowed to use" | "Most secure" mode doesn't allow `http://` addresses away from home | Choose "Less secure" (Tailscale encrypts anyway), or set up HTTPS later |
 | Tailscale admin console: "This machine does not expose any routes" | No subnet routes advertised | Tailscale app → Advertise subnet routes → add `192.168.1.0/24`, then approve in the console |
+| Automation editor shows "Unknown entity" | An entity ID in the YAML is wrong (guessed) | Look it up: Devices → device → sensor → gear; IDs don't always follow the same pattern ([guide 12](12-sensors.md)) |
+| Orange ✕ on a condition in the editor | The condition isn't true right now (e.g. "Sun is set" at noon) | Normal |
+| Humidity above 60 %, but no "open the window" notification | `numeric_state` fires only when the value **crosses** 60 % | Hourly re-check trigger ([guide 13](13-automations.md)) |
+| No "Developer tools" in Settings | Renamed to **Tools** in this version | Settings → Tools → Actions |
+| Motion sensor only reacts to a hand right above it | Lying flat | Stand it up, facing the walking path |
+| Siri answers only in text | "Siri Responses: Automatic" + phone on silent | Choose **Prefer Spoken Responses** |
+| "Hey Siri" doesn't react while filming | The camera uses the microphone | Film with another device |
+| Can't scan the HomeKit QR code | It's shown on the same phone | Home app → Add Accessory → **More options…** → enter the 8-digit code |
+| TV has no sound after playing music from the phone | Amplifier stays on the AirPlay input | Switch the Eversolo back to **HDMI ARC** |

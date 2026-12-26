@@ -30,7 +30,10 @@ My home lab, named after the world of Naruto. If you know the series, the names 
 | 9 | [Smart bulbs and the desk plug](docs/09-lights-and-plugs.md) |
 | 10 | [Balcony lights on an outdoor smart plug](docs/10-balcony-lights.md) |
 | 11 | [Remote access with Tailscale](docs/11-remote-access-tailscale.md) |
-| next | Sensors (temperature, windows, motion) and first automations |
+| 12 | [More sensors: temperature, windows, balcony door, motion](docs/12-sensors.md) |
+| 13 | [First automations: balcony, kitchen motion, airing, rain, heating](docs/13-automations.md) |
+| 14 | [Voice control (Siri), the amplifier and the robot vacuum](docs/14-voice-and-media.md) |
+| next | Robot vacuum automations, Alexa, smart radiator thermostats |
 
 Also see: [Troubleshooting](docs/troubleshooting.md) · [Glossary](docs/glossary.md) · [Retrospective: getting Thread to work](docs/retrospective.md)
 
@@ -42,7 +45,8 @@ Also see: [Troubleshooting](docs/troubleshooting.md) · [Glossary](docs/glossary
 | Hypervisor | Proxmox VE 9.x on `konoha.home`, `https://<server-ip>:8006`, wired to the router |
 | Home Assistant | Home Assistant OS VM `shikamaru` (VM 100, 2 cores, 4 GB RAM), `http://<ha-ip>` (port 80, see [guide 11](docs/11-remote-access-tailscale.md)); remote access via Tailscale |
 | Thread border router | Google TV Streamer (Thread enabled in its settings) |
-| Devices | IKEA via Matter over Thread: TIMMERFLOTTE (temp/humidity), MYGGBETT (window), KAJPLATS bulbs (E27, E14, GU10), GRILLPLATS plug. Full list in [guide 9](docs/09-lights-and-plugs.md) |
+| Devices | IKEA via Matter over Thread: TIMMERFLOTTE (temp/humidity), MYGGBETT (windows/door), MYGGSPRAY (motion), KAJPLATS bulbs (E27, E14, GU10), GRILLPLATS and TOFSMYGGA plugs. Full lists in [guide 9](docs/09-lights-and-plugs.md) and [guide 12](docs/12-sensors.md). Also: Eversolo PLAY amplifier, Roborock Qrevo ([guide 14](docs/14-voice-and-media.md)) |
+| Voice | Google Assistant (Google Home), Siri (HomeKit Bridge) |
 
 ## Rules for this repo
 
